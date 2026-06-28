@@ -1,0 +1,1 @@
+const t=new Date('2026-07-24T20:00:00').getTime();setInterval(()=>{let d=t-Date.now();if(d<0){count.innerHTML='Bugün Büyük Gün!';return;}let g=Math.floor(d/86400000),s=Math.floor(d%86400000/3600000),m=Math.floor(d%3600000/60000),sn=Math.floor(d%60000/1000);count.innerHTML=`${g} Gün ${s} Saat ${m} Dakika ${sn} Sn`;},1000);
